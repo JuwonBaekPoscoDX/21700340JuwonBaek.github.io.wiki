@@ -10,5 +10,5 @@ https://theorydb.github.io/envops/2019/05/03/envops-blog-github-pages-jekyll/
 
 마크다운https://gist.github.com/ihoneymon/652be052a0727ad59601
 
-[자바 단축키](https://seohs.tistory.com/488)
+## [자바 단축키](https://seohs.tistory.com/488)
 
